@@ -50,7 +50,11 @@ $('cards').append(guideLink)
 $('talk').onclick=()=>{$('topic').value=$('service').textContent;modal.close()}
 modal.onclick=e=>{if(e.target===modal||e.target.closest('.close'))modal.close()}
 $('form').onsubmit=e=>{e.preventDefault();window.open('https://wa.me/5511982499029?text='+encodeURIComponent('Olá, HGKTECH! '+($('company').value.trim() ? $('company').value.trim()+' aqui. ' : '')+'Gostaria de conversar sobre '+$('topic').value+'. '+$('message').value.trim()),'_blank','noopener')}
-const partners=[['ProKi','proki.png','https://www.proki.com.br/'],['Madrial Tec','madrial.png','https://madrialtec.com.br/']]
+const partners=[
+ ['ProKi','proki.png','https://www.proki.com.br/'],
+ ['Madrial Tec','madrial.png','https://madrialtec.com.br/'],
+ ['BPM Tecnologia','bpm.svg','https://bpm.tec.br/']
+]
 for(const [name,logo,url] of partners){
  const link=document.createElement('a')
  link.href=url

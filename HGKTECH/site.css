@@ -18,7 +18,7 @@ dialog{width:min(92%,560px);background:#050f23;border:1px solid #25436a;border-r
 #partnerLinks img{width:84px;height:36px;object-fit:contain;background:white;border-radius:5px;padding:4px}
 #partnerLinks svg{margin-left:auto;color:var(--blue);width:17px}
 @media(max-width:960px){#partnerLinks:not([hidden]){position:static;width:100%;padding:3px;box-shadow:none}#partnerLinks a{gap:10px;padding:10px 6px}#partnerLinks img{width:72px}}
-#partnerLinks img[src="madrial.png"],#results img[src="madrial.png"]{background:#15223a}
+:is(#partnerLinks,#results) img:is([src="madrial.png"],[src="bpm.svg"]){background:#15223a}
 
 /* Navegação e ações */
 header {
